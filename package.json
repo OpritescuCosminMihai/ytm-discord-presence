@@ -1,0 +1,8 @@
+{
+  "name": "ytm-discord-presence",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node helper/index.js", "test": "node --test test/helper.test.js" }
+}

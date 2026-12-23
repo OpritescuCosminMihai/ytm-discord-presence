@@ -1,0 +1,9 @@
+# Personal settings and logs stay on your computer
+helper/config.json
+*.log
+.env*
+
+node_modules/
+*.zip
+.DS_Store
+Thumbs.db
